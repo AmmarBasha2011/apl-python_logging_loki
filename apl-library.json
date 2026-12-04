@@ -1,0 +1,20 @@
+{
+  "name": "python_logging_loki",
+  "package": "python-logging-loki",
+  "version": "1.0.0",
+  "title": "مكتبة python_logging_loki — مكتبة logging_loki للغة APL للغة APL",
+  "description": "مكتبة logging_loki للغة APL. كلمات عربية للغة APL تلف حزمة logging_loki.",
+  "entry": "python_logging_loki_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-logging-loki"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_logging_loki"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_logging_loki"
+}
