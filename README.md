@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة python_logging_loki للغة APL
 
 مكتبة logging_loki للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `logging_loki`.
